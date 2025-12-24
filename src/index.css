@@ -1,0 +1,301 @@
+body {
+
+}
+
+
+
+.welcome-message {
+  text-align: center;
+  color: #163233; 
+  /* color: -webkit-linear-gradient( to right bottom, #163233, #0c4947, #006157, #007a63,#07936b); 
+  color: linear-gradient(to to right bottom, #163233, #0c4947, #006157, #007a63,#07936b); */
+  font-size: 36px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #163233 0%, #007a63 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0px 17px 15px rgba(255, 255, 255, 0.7);
+  font-family: "Roboto Slab", serif;
+  font-optical-sizing: auto;
+  /* font-weight: 400; */
+  font-style: normal;
+}
+
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    /* font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal; */
+}
+
+section {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+.section-header {
+  text-align: center;
+}
+
+.invoice-preview {
+  padding: 2rem;
+}
+
+.logo-section {
+  display: flex;
+  justify-content: space-between; 
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 1rem;
+}
+
+.logo {
+  flex: 1;
+}
+
+.logo img{
+  width: 100px;
+  height: 100px
+}
+
+.invoice-details {
+  text-align: right;
+  flex: 1;
+  flex-direction: column;
+}
+
+h3 {
+  font-size: 22px;
+  font-weight: 550;
+  color: #007a63;
+}
+
+h4 {
+  /* color:  #007a63; */
+  font-size: 20px;
+  font-weight: 430;
+  font-family: "Roboto", sans-serif;
+}
+
+.input-font {
+  padding: 0.45rem;
+  border-radius: 7px;
+  border: none;
+  box-shadow: 0 0 8px #b0c9bf  /*rgba(162, 161, 161, 0.5)*/;
+  margin-top: 0.3rem;
+}
+
+
+
+.invoice-field {
+  flex: 1;
+  /* flex-direction: column; */
+  margin-top: 0.5rem;
+}
+
+.company-section {
+  display: flex;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.company-details {
+  flex: 1;
+}
+
+.company-bank-details {
+  flex: 1;
+}
+
+.client {
+  margin: 0.4rem 0rem;
+}
+.client-section {
+  padding: 1.5rem 0rem;
+}
+
+.payment-details {
+  padding: 1rem 0rem;
+}
+
+.item-table {
+  background-color: #b0c9bf;
+  padding: 1rem;
+}
+
+.item-table th {
+  border-radius: 5px;
+  border: none;
+}
+
+.table-style {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.table-style td {
+  padding: 0.7rem;
+}
+
+.table-style tr {
+  background-color: rgb(231, 229, 229);
+}
+
+
+.bill-section {
+  text-align: right;
+  margin-bottom: 2rem;
+}
+
+.final-bill {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0rem;
+  margin-left: auto;
+  width: 300px;
+}
+
+.total-bill {
+  border-top: 2px solid #e0e0e0;
+}
+
+.comment-footer {
+  padding: 1rem;
+  background-color: #f0eded;
+}
+
+.comment-footer h4 {
+  margin: 0px;
+}
+
+.form-header {
+  text-align: center;
+}
+
+.form-section {
+  margin: 2rem 2rem;
+}
+
+.form-section h4 {
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.dueDate-currency-tax {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-bottom: 1rem;
+}
+
+
+.item-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+}
+
+thead {
+  display: table-header-group;
+  vertical-align: middle;
+  unicode-bidi: isolate;
+  border-color: inherit;
+}
+
+.item-table th {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    border: none;
+}
+
+tr {
+    display: table-row;
+    vertical-align: inherit;
+    unicode-bidi: isolate;
+    border-color: inherit;
+}
+
+tbody {
+    display: table-row-group;
+    vertical-align: middle;
+    unicode-bidi: isolate;
+    border-color: inherit;
+}
+
+td {
+    display: table-cell;
+    vertical-align: inherit;
+    unicode-bidi: isolate;
+    border: none;
+}
+
+.item-table th, .item-table td {
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 1px solid var(--table-border);
+}
+
+.item-table td input {
+    width: 100%;
+    font-size: 0.9rem;
+    border-width: initial;
+    border-style: none;
+    border-color: initial;
+    border-image: initial;
+    background: transparent;
+    padding: 0.3rem 0rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.item-table td input:focus {
+    outline: none;
+}
+
+.comment {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.comment-area {
+  grid-column: 1;
+  width: 100%
+}
+
+.download-section {
+  text-align: center;
+}
+
+.download-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  font-size: 15px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
